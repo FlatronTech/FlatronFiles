@@ -1,2 +1,2 @@
 # FlatronFiles
-Here are files for download on flatronfiles.rf.gd!
+Here are files for download on **[Flatron Files](https://flatronfiles.gt.tc)**!
